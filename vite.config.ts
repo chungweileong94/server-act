@@ -6,12 +6,11 @@ export default defineConfig({
     "*": "vp check --fix",
   },
   fmt: {
-    ignorePatterns: ["**/drizzle/meta/**/*.json"],
     printWidth: 80,
     sortImports: {
       newlinesBetween: false,
     },
-    experimentalTailwindcss: {},
+    sortTailwindcss: {},
   },
   lint: {
     extends: [config],
